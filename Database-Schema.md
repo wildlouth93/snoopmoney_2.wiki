@@ -31,7 +31,7 @@
 | column_name    	| data_type 	| details               	|
 |----------------	|-----------	|-----------------------	|
 | id             	| integer   	| not null, primary key 	|
-| companies_list 	| ??        	| ??                    	|
+| company_id 	| ??        	| ??                    	|
 | user_id        	| integer   	| not null, foreign key 	|
 
 * belongs_to user
