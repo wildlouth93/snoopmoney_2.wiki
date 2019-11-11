@@ -4,18 +4,16 @@
 # API Endpoints
 ## users
 * **POST** /api/users - sign up
+* **SHOW** /api/users/user_id - show user page 
 
 ## session
 * **POST** /api/session - log in 
 * **DELETE** /api/session - log out
 
-## account
-* **GET** /api/account -- account homepage??
-
 ## watchlist
-* **GET** /api/watchlists -- returns watchlist
 * **POST** /api/watchlists -- create new watchlist
 * **GET** /api/watchlists/:watchlistID -- shows individual watchlist
+* **PATCH** /api/watchlists/:watchlistID -- edit watchlist with new watchlistItem
 
 ## holdings
 * **GET** /api/holdings -- returns holdings
@@ -23,3 +21,6 @@
 *** GET** /api/holdings/:holdingID -- returns individual holding 
 * **PATCH** /api/holdings/:holdingID -- edit holding, buy more stock
 * **DELETE** /api/holdings/:holdingID -- delete holding, sell stock
+
+## company 
+* **GET** ???/companies -- returns companies according to search params
