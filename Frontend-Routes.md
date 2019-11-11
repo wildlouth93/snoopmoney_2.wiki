@@ -24,3 +24,6 @@ The following routes, defined in App, will render components between NavBar/Sear
 * /signup 
   * SessionForm
 * STOCK API STUFF -- Not 100% nailed down yet
+* /companies 
+  * return information about companies searched for
+  * CompanyIndex 
