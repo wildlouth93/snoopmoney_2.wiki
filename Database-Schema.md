@@ -10,7 +10,7 @@
 | password_digest 	| string    	| not null                  	|
 | session_token   	| string    	| not null, indexed, unique 	|
 
-* has_many watchLists
+* has_many watchListItems
 * has_many holdings
 
 # Holding
@@ -26,7 +26,7 @@
 * belongs_to user
 * belongs_to company???
 
-# WatchList
+# WatchListItem
 
 | column_name    	| data_type 	| details               	|
 |----------------	|-----------	|-----------------------	|
